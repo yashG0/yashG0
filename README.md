@@ -1,135 +1,278 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="./assets/y-logo.svg" width="100" alt="Y — Yash's personal logo" />
+\<img src="./assets/y-logo.svg" width="105" alt="Y — Yash personal emblem" />
 
-# Yash Gaurkar
+\<br/>
+
+# YASH GAURKAR
 
 ### Python Backend Developer
 
-Building APIs · Backend Systems · Developer Tools
+**I build the logic behind the interface.**
+
+APIs / Backend Systems / Databases / Developer Tools
 
 Nagpur, India
 
-<a href="https://www.linkedin.com/in/yash-gaurkar-a897b3228/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/yashG0?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292f?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
+\<br/>
 
-<br/>
+\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">\<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-FFFFFF?style=for-the-badge&labelColor=171717&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-CONNECT-FFFFFF?style=for-the-badge\&labelColor=171717\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />\</a>
+\<a href="[https://github.com/yashG0?tab=repositories](https://github.com/yashG0?tab=repositories)">\<img src="[https://img.shields.io/badge/EXPLORE-PROJECTS-FFFFFF?style=for-the-badge&labelColor=171717&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE-PROJECTS-FFFFFF?style=for-the-badge\&labelColor=171717\&logo=github\&logoColor=white)" alt="Projects" />\</a>
 
-<a href="#about">About</a> ·
-<a href="#projects">Projects</a> ·
-<a href="#architecture">Architecture</a> ·
-<a href="#stack">Stack</a> ·
-<a href="#principles">Principles</a>
+\<br/>\<br/>
 
-</div>
+`PYTHON FIRST`   `BACKEND FOCUSED`   `LINUX USER`
+
+\<br/>
+
+[01 — About](#01--about)   /  
+[02 — Work](#02--selected-work)   /  
+[03 — Architecture](#03--how-i-think)   /  
+[04 — Stack](#04--toolkit)   /  
+[05 — Principles](#05--principles)
+
+\</div>
 
 ---
 
-## About
+\<div align="center">
 
-I enjoy building software and understanding what happens beneath the interface.
+\<sub>01 / THE DEVELOPER\</sub>
 
-My primary focus is **Python backend development**, API design, databases and maintainable application architecture.
+## Understanding what happens underneath.
+
+\</div>
+
+## 01 / About
+
+I'm a developer who enjoys working behind the interface — where requests become operations, data becomes useful information, and engineering decisions shape how software behaves.
+
+My primary focus is **Python backend development**.
+
+I work with APIs, databases and application architecture, while continuously improving my understanding of how software works internally.
 
 ```python
 class Yash:
-    primary = ["Python", "FastAPI", "Django"]
-    databases = ["PostgreSQL", "SQLite"]
-    exploring = ["Go", "Rust", "System Design"]
-    environment = "Linux"
+    identity = "Backend Developer"
+
+    primary_language = "Python"
+
+    backend = [
+        "FastAPI",
+        "Django REST Framework",
+    ]
+
+    databases = [
+        "PostgreSQL",
+        "SQLite",
+    ]
+
+    exploring = [
+        "Go",
+        "Rust",
+        "System Design",
+    ]
+
+    environment = "CachyOS / Linux"
 ```
 
-## Currently
+\<details>
+\<summary>\<strong>More about my interests\</strong>\</summary>
 
-- **Building** — Backend applications and developer tools.
-- **Learning** — Advanced Python, PostgreSQL and system design.
-- **Exploring** — Go, concurrency and systems programming.
+- Designing understandable backend architectures.
+- Building secure and maintainable APIs.
+- Understanding database internals and query performance.
+- Exploring Linux and systems programming.
+- Creating useful developer tools.
 
-## Projects
-
-| Project | Description | Technology |
-|:--|:--|:--|
-| [DevShow ↗](https://github.com/yashG0/DevShow) | Developer showcase platform | Python · FastAPI |
-| [Ledger ↗](https://github.com/yashG0/full-stack-job-application-tracker) | Job application tracker | Django REST · PostgreSQL |
-| [ReqLab ↗](https://github.com/yashG0/reqlab) | Native API testing workbench | Python · GTK4 |
-| [LinkPulse ↗](https://github.com/yashG0/linkpulse-website-monitoring-tool) | Website uptime monitoring | Go · PostgreSQL |
-
-<details>
-<summary><strong>Explore my development interests</strong></summary>
-
-- Backend architecture and API design.
-- Database engineering and query optimization.
-- Authentication and application security.
-- Linux and developer tooling.
-- Maintainable and testable software.
-
-</details>
-
-## Architecture
-
-I prefer explicit boundaries, thin handlers and separated business logic.
-
-```mermaid
-flowchart LR
-    A([Client]) --> B[FastAPI]
-    B --> C[Service Layer]
-    C --> D[Repository]
-    D --> E[(PostgreSQL)]
-```
-
-<details>
-<summary><strong>My engineering approach</strong></summary>
-
-- Keep route handlers focused on HTTP concerns.
-- Separate business logic from database operations.
-- Validate inputs and handle errors explicitly.
-- Design for maintainability and security.
-- Prefer understandable solutions over unnecessary complexity.
-
-</details>
-
-## Stack
-
-**Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,go,rust" height="38" alt="Python, Go and Rust" />
-</p>
-
-**Backend & Databases**
-
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite" height="38" alt="FastAPI, Django, PostgreSQL and SQLite" />
-</p>
-
-**Tools & Environment**
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,docker,git" height="38" alt="Linux, Docker and Git" />
-</p>
-
-## Principles
-
-| Principle | Belief |
-|:--|:--|
-| Simplicity | Understandable over complicated |
-| Architecture | Clear responsibilities |
-| Reliability | Predictable behaviour |
-| Learning | Build, break, debug, improve |
-| Honesty | Never claim what I haven't learned |
+\</details>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-<img src="./assets/y-logo.svg" width="42" alt="Y" />
+\<sub>02 / THINGS I'VE BUILT\</sub>
 
-### Build with curiosity. Understand deeply.
+## Selected work.
 
-<a href="https://www.linkedin.com/in/yash-gaurkar-a897b3228/">Let's connect ↗</a>
+*Software should be useful before it should be impressive.*
 
-<br/><br/>
+\</div>
 
-<sub>Designed with intention. Built through curiosity.</sub>
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-</div>
+**01 — DevShow**
+
+### Developer Showcase
+
+A platform for developers to present their profiles and projects through a unified public space.
+
+`PYTHON` `FASTAPI` `POSTGRESQL`
+
+\<a href="[https://github.com/yashG0/DevShow](https://github.com/yashG0/DevShow)">Explore backend ↗\</a>
+
+\</td> \<td width="50%" valign="top">
+
+**02 — Ledger**
+
+### Application Tracker
+
+A job application management API with authentication, user isolation and application history.
+
+`DJANGO REST` `POSTGRESQL`
+
+\<a href="[https://github.com/yashG0/full-stack-job-application-tracker](https://github.com/yashG0/full-stack-job-application-tracker)">Explore repository ↗\</a>
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+**03 — ReqLab**
+
+### API Testing Workbench
+
+A native Linux application for making HTTP requests and inspecting API responses.
+
+`PYTHON` `GTK4` `LIBADWAITA`
+
+\<a href="[https://github.com/yashG0/reqlab](https://github.com/yashG0/reqlab)">Explore repository ↗\</a>
+
+\</td> \<td width="50%" valign="top">
+
+**04 — LinkPulse**
+
+### Website Monitoring
+
+A monitoring service focused on website availability, persistence and reliable development workflows.
+
+`GO` `GORM` `POSTGRESQL`
+
+\<a href="[https://github.com/yashG0/linkpulse-website-monitoring-tool](https://github.com/yashG0/linkpulse-website-monitoring-tool)">Explore repository ↗\</a>
+
+\</td>
+\</tr>
+\</table>
+
+\<details> \<summary>\<strong>What I look for when building a project\</strong>\</summary>
+
+1. A real problem worth solving.
+2. A clear separation of responsibilities.
+3. Predictable application behaviour.
+4. Appropriate data modelling.
+5. A maintainable development workflow.
+
+\</details>
+
+---
+
+\<div align="center">
+
+\<sub>03 / ENGINEERING THINKING\</sub>
+
+## How I think about backend systems.
+
+\</div>
+
+A request should have a predictable journey through an application.
+
+```mermaid
+flowchart TD
+    A(["HTTP Request"]) --> B["API Router"]
+    B --> C["Validation & Authentication"]
+    C --> D["Service Layer"]
+    D --> E["Repository"]
+    E --> F[("PostgreSQL")]
+    F --> E
+    E --> D
+    D --> G(["HTTP Response"])
+```
+
+\<details> \<summary>\<strong>Architecture decisions I care about\</strong>\</summary>
+
+| Area            | Approach                         |
+| :-------------- | :------------------------------- |
+| API             | Clear contracts and validation   |
+| Authentication  | Explicit authorization           |
+| Business logic  | Separate service layer           |
+| Database        | Structured data access           |
+| Errors          | Predictable handling             |
+| Maintainability | Small, understandable components |
+
+\</details>
+
+---
+
+\<div align="center">
+
+\<sub>04 / THE TOOLKIT\</sub>
+
+## Tools I work with.
+
+\</div>
+
+**01 — Languages**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=python,go,rust](https://skillicons.dev/icons?i=python,go,rust)" height="42" alt="Python, Go and Rust" />
+\</p>
+
+**02 — Backend Engineering**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=fastapi,django](https://skillicons.dev/icons?i=fastapi,django)" height="42" alt="FastAPI and Django" /> \</p>
+
+**03 — Data**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=postgres,sqlite](https://skillicons.dev/icons?i=postgres,sqlite)" height="42" alt="PostgreSQL and SQLite" /> \</p>
+
+**04 — Infrastructure & Environment**
+
+\<p> \<img src="[https://skillicons.dev/icons?i=linux,docker,git](https://skillicons.dev/icons?i=linux,docker,git)" height="42" alt="Linux, Docker and Git" /> \</p>
+
+\<details> \<summary>\<strong>What I'm learning next\</strong>\</summary>
+
+- Deeper Python internals.
+- PostgreSQL query planning and optimization.
+- Distributed systems fundamentals.
+- Concurrency and systems programming.
+- Production-oriented system design.
+
+\</details>
+
+---
+
+\<div align="center">
+
+\<sub>05 / ENGINEERING PHILOSOPHY\</sub>
+
+## Principles over trends.
+
+\</div>
+
+| Principle     | How I approach it                               |
+| :------------ | :---------------------------------------------- |
+| Simplicity    | Prefer clarity over unnecessary abstraction.    |
+| Understanding | Know why something works, not just how.         |
+| Reliability   | Make behaviour predictable.                     |
+| Security      | Treat validation and authorization seriously.   |
+| Curiosity     | Build, break, investigate and improve.          |
+| Honesty       | Distinguish what I know from what I'm learning. |
+
+---
+
+\<div align="center">
+
+\<img src="./assets/y-logo.svg" width="52" alt="Y emblem" />
+
+# Y / END
+
+**Still building. Still understanding.**
+
+Interested in backend engineering, open-source software and meaningful technical conversations.
+
+\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">CONNECT ON LINKEDIN ↗\</a>
+
+\<br/>\<br/>
+
+\<sub>YASH GAURKAR · NAGPUR, INDIA · 2026\</sub>
+
+\</div>
