@@ -19,10 +19,10 @@ I build APIs, data models and developer tools, mostly in **Python**. I like know
 
 <img src="./assets/request-path-v2.svg" width="100%" alt="Router, validation and auth, service, repository, PostgreSQL" />
 
-<img src="./assets/stack-v2.svg" width="100%" alt="Python, Go, Rust, FastAPI, Django REST Framework, PostgreSQL, SQLite, CachyOS Linux, Docker, Git" />
+<img src="./assets/stack-v3.svg" width="100%" alt="Python, Go, Rust, FastAPI, Django REST Framework, PostgreSQL, SQLite, Linux, Docker, Git" />
 
 ## Currently learning
 
 Python internals, PostgreSQL query planning, concurrency, distributed systems and system design.
 
-<a href="https://www.linkedin.com/in/yash-gaurkar-a897b3228/"><img src="./assets/footer.svg" width="100%" alt="Still building. Still understanding. Connect on LinkedIn." /></a>
+<a href="https://www.linkedin.com/in/yash-gaurkar-a897b3228/"><img src="./assets/footer-v3.svg" width="100%" alt="Still building. Still understanding. Connect on LinkedIn." /></a>
