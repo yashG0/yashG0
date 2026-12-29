@@ -1,23 +1,32 @@
 &#x20;\<div align="center">
 
-\<img src="assets/y-logo.webp" alt="Yash personal Y emblem" width="115" />
+\<img src="assets/y-logo.webp" alt="Yash personal Y emblem" width="110" />
 
 # Yash Gaurkar
 
 ### Python Backend Developer
 
-Building APIs, backend services and developer tools with Python.
+Building APIs, backend systems and developer tools with Python.
 
 Nagpur, India
 
 \<br/>
 
-\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" />\</a>
-\<a href="[https://github.com/yashG0?tab=repositories](https://github.com/yashG0?tab=repositories)">\<img src="[https://img.shields.io/badge/Projects-Explore-white?style=flat-square&logo=github&logoColor=black](https://img.shields.io/badge/Projects-Explore-white?style=flat-square\&logo=github\&logoColor=black)" />\</a>
+\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+\</a>
+\<a href="[https://github.com/yashG0?tab=repositories](https://github.com/yashG0?tab=repositories)">
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-Projects-24292f?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Projects-24292f?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub Projects" />
+\</a>
 
-\<br/>
+\<br/>\<br/>
 
-[About](#about) · [Currently](#currently) · [Architecture](#architecture) · [Projects](#selected-projects) · [Stack](#technology-stack) · [Principles](#engineering-principles)
+\<a href="#about">About\</a> ·
+\<a href="#currently">Currently\</a> ·
+\<a href="#architecture">Architecture\</a> ·
+\<a href="#selected-projects">Projects\</a> ·
+\<a href="#technology-stack">Stack\</a> ·
+\<a href="#engineering-principles">Principles\</a>
 
 \</div>
 
@@ -27,9 +36,9 @@ Nagpur, India
 
 I'm a backend-focused developer interested in understanding how software works beneath the interface.
 
-My primary focus is **Python**, particularly building APIs, designing application logic, working with databases, and developing maintainable backend systems.
+My primary focus is **Python**, especially API development, application architecture, database design and building maintainable backend systems.
 
-I enjoy understanding the reasoning behind engineering decisions rather than simply making things work.
+I enjoy solving problems, understanding engineering decisions and building tools that are genuinely useful.
 
 ```python
 from dataclasses import dataclass
@@ -40,25 +49,38 @@ class Developer:
     role: str = "Python Backend Developer"
     location: str = "Nagpur, India"
 
-    primary: tuple = ("Python", "FastAPI", "Django")
-    databases: tuple = ("PostgreSQL", "SQLite")
-    exploring: tuple = ("Go", "Rust", "System Design")
+    primary: tuple = (
+        "Python",
+        "FastAPI",
+        "Django",
+    )
+
+    databases: tuple = (
+        "PostgreSQL",
+        "SQLite",
+    )
+
+    exploring: tuple = (
+        "Go",
+        "Rust",
+        "System Design",
+    )
 
     interests: tuple = (
-        "Backend architecture",
-        "API design",
-        "Database engineering",
+        "Backend Architecture",
+        "API Design",
+        "Database Engineering",
         "Linux",
-        "Developer tools",
+        "Developer Tools",
     )
 ```
 
 ## Currently
 
-- **Building:** Backend applications and developer-focused tools.
-- **Learning:** Advanced Python, FastAPI, PostgreSQL and system design.
-- **Exploring:** Go, concurrency and systems programming.
-- **Interested in:** Clean architecture, API security, performance and reliability.
+- **Building** — Backend applications and developer-focused tools.
+- **Learning** — Advanced Python, FastAPI, PostgreSQL and system design.
+- **Exploring** — Go, concurrency and systems programming.
+- **Interested in** — API security, clean architecture, performance and reliability.
 
 ## Architecture
 
@@ -74,9 +96,6 @@ flowchart TD
 
     D --> G[Business Logic]
     G --> E
-
-    style A fill:#111827,stroke:#64748b,color:#fff
-    style F fill:#1e293b,stroke:#60a5fa,color:#fff
 ```
 
 My approach:
@@ -85,7 +104,7 @@ My approach:
 - Put business rules in the service layer.
 - Separate database operations from application logic.
 - Validate inputs and handle errors explicitly.
-- Design security and maintainability from the beginning.
+- Consider security and maintainability from the beginning.
 
 ## Selected Projects
 
@@ -93,27 +112,25 @@ My approach:
 \<tr>
 \<td width="50%" valign="top">
 
-### DevShow
+\<h3>DevShow\</h3>
 
 **Developer showcase platform**
 
 A platform for developers to present their profiles and projects through a single public-facing space.
 
-- Authentication with JWT
+- JWT authentication
 - User and project management
 - Media management
 - Backend APIs and metrics
 
 **Stack:** Python · FastAPI · PostgreSQL · React
 
-\<br/>
-
 \<a href="[https://github.com/yashG0/DevShow](https://github.com/yashG0/DevShow)">Backend Repository ↗\</a>
 
 \</td>
 \<td width="50%" valign="top">
 
-### Ledger
+\<h3>Ledger\</h3>
 
 **Job application tracker**
 
@@ -127,8 +144,6 @@ An API for managing job applications and tracking their progress.
 
 **Stack:** Python · Django REST · PostgreSQL · React
 
-\<br/>
-
 \<a href="[https://github.com/yashG0/full-stack-job-application-tracker](https://github.com/yashG0/full-stack-job-application-tracker)">Repository ↗\</a>
 
 \</td>
@@ -136,27 +151,7 @@ An API for managing job applications and tracking their progress.
 \<tr>
 \<td width="50%" valign="top">
 
-### LinkPulse
-
-**Website monitoring tool**
-
-A backend service for monitoring website availability and uptime.
-
-- Monitoring workflows
-- Database persistence
-- Versioned migrations
-- Containerized development
-
-**Stack:** Go · GORM · PostgreSQL · Podman
-
-\<br/>
-
-\<a href="[https://github.com/yashG0/linkpulse-website-monitoring-tool](https://github.com/yashG0/linkpulse-website-monitoring-tool)">Repository ↗\</a>
-
-\</td>
-\<td width="50%" valign="top">
-
-### ReqLab
+\<h3>ReqLab\</h3>
 
 **Native API testing workbench**
 
@@ -168,43 +163,57 @@ A Linux desktop application for working with HTTP APIs.
 
 **Stack:** Python · GTK4 · Libadwaita
 
-\<br/>
-
 \<a href="[https://github.com/yashG0/reqlab](https://github.com/yashG0/reqlab)">Repository ↗\</a>
+
+\</td> \<td width="50%" valign="top">
+
+\<h3>LinkPulse\</h3>
+
+**Website monitoring tool**
+
+A backend service for monitoring website availability and uptime.
+
+- Website monitoring
+- Database persistence
+- Versioned migrations
+- Containerized development
+
+**Stack:** Go · GORM · PostgreSQL · Podman
+
+\<a href="[https://github.com/yashG0/linkpulse-website-monitoring-tool](https://github.com/yashG0/linkpulse-website-monitoring-tool)">Repository ↗\</a>
 
 \</td> \</tr> \</table>
 
 ## Technology Stack
 
-**Primary languages**
+**Languages**
 
 \<p>
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white](https://img.shields.io/badge/Go-00ADD8?style=flat-square\&logo=go\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Rust-Learning-000000?style=flat-square&logo=rust&logoColor=white](https://img.shields.io/badge/Rust-Learning-000000?style=flat-square\&logo=rust\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python" />
+\<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)" alt="SQL" />
+\<img src="[https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white](https://img.shields.io/badge/Go-00ADD8?style=flat-square\&logo=go\&logoColor=white)" alt="Go" />
+\<img src="[https://img.shields.io/badge/Rust-Learning-000000?style=flat-square&logo=rust&logoColor=white](https://img.shields.io/badge/Rust-Learning-000000?style=flat-square\&logo=rust\&logoColor=white)" alt="Rust" />
 \</p>
 
-**Python ecosystem**
-
-\<p> \<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square\&logo=sqlalchemy\&logoColor=white)" /> \</p>
-
-**Databases and infrastructure**
+**Python Ecosystem**
 
 \<p>
-\<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white](https://img.shields.io/badge/Podman-892CA0?style=flat-square\&logo=podman\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)" alt="FastAPI" />
+\<img src="[https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)" alt="Django" />
 \</p>
 
-**Development environment**
+**Databases & Infrastructure**
 
 \<p>
-\<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/CachyOS-1793D1?style=flat-square&logo=archlinux&logoColor=white](https://img.shields.io/badge/CachyOS-1793D1?style=flat-square\&logo=archlinux\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" alt="PostgreSQL" />
+\<img src="[https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white](https://img.shields.io/badge/SQLite-003B57?style=flat-square\&logo=sqlite\&logoColor=white)" alt="SQLite" />
+\<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" alt="Docker" />
+\<img src="[https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white](https://img.shields.io/badge/Podman-892CA0?style=flat-square\&logo=podman\&logoColor=white)" alt="Podman" />
 \</p>
+
+**Development Environment**
+
+\<p> \<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" alt="Linux" /> \<img src="[https://img.shields.io/badge/CachyOS-1793D1?style=flat-square&logo=archlinux&logoColor=white](https://img.shields.io/badge/CachyOS-1793D1?style=flat-square\&logo=archlinux\&logoColor=white)" alt="CachyOS" /> \<img src="[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)" alt="Git" /> \</p>
 
 ## Engineering Principles
 
@@ -221,15 +230,17 @@ honesty:        Be clear about what I know and what I'm learning.
 
 \<div align="center">
 
-\<img src="assets/y-logo.webp" width="48" alt="Y" />
+\<img src="assets/y-logo.webp" alt="Y" width="45" />
 
 ### Interested in building something meaningful?
 
-I'm always open to connecting with developers and discussing backend engineering.
+Always open to connecting with developers and discussing backend engineering.
 
-\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">Connect on LinkedIn ↗\</a>
+\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">
+&#x20; Connect on LinkedIn ↗
+\</a>
 
-\<br/>
+\<br/>\<br/>
 
 \<sub>Built with curiosity. Driven by understanding.\</sub>
 
