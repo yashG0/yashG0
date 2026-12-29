@@ -1,21 +1,27 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="assets/y-logo.svg" width="100" alt="Y — Yash's personal logo" />
+<img src="./assets/y-logo.svg" width="100" alt="Y — Yash's personal logo" />
 
 # Yash Gaurkar
 
-**Python Backend Developer**
+### Python Backend Developer
 
 Building APIs · Backend Systems · Developer Tools
 
 Nagpur, India
 
-\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" />\</a>
-\<a href="[https://github.com/yashG0?tab=repositories](https://github.com/yashG0?tab=repositories)">\<img src="[https://img.shields.io/badge/Projects-Explore-24292f?style=flat-square&logo=github](https://img.shields.io/badge/Projects-Explore-24292f?style=flat-square\&logo=github)" />\</a>
+<a href="https://www.linkedin.com/in/yash-gaurkar-a897b3228/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/yashG0?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-24292f?style=flat-square&logo=github&logoColor=white" alt="Projects" /></a>
 
-[About](#about) · [Projects](#projects) · [Stack](#stack) · [Principles](#principles)
+<br/>
 
-\</div>
+<a href="#about">About</a> ·
+<a href="#projects">Projects</a> ·
+<a href="#architecture">Architecture</a> ·
+<a href="#stack">Stack</a> ·
+<a href="#principles">Principles</a>
+
+</div>
 
 ---
 
@@ -33,25 +39,35 @@ class Yash:
     environment = "Linux"
 ```
 
+## Currently
+
+- **Building** — Backend applications and developer tools.
+- **Learning** — Advanced Python, PostgreSQL and system design.
+- **Exploring** — Go, concurrency and systems programming.
+
 ## Projects
 
-| Project                                                                    | Description                  | Technology               |
-| :------------------------------------------------------------------------- | :--------------------------- | :----------------------- |
-| [DevShow ↗](https://github.com/yashG0/DevShow)                             | Developer showcase platform  | Python · FastAPI         |
-| [Ledger ↗](https://github.com/yashG0/full-stack-job-application-tracker)   | Job application tracker      | Django REST · PostgreSQL |
-| [ReqLab ↗](https://github.com/yashG0/reqlab)                               | Native API testing workbench | Python · GTK4            |
-| [LinkPulse ↗](https://github.com/yashG0/linkpulse-website-monitoring-tool) | Website uptime monitoring    | Go · PostgreSQL          |
+| Project | Description | Technology |
+|:--|:--|:--|
+| [DevShow ↗](https://github.com/yashG0/DevShow) | Developer showcase platform | Python · FastAPI |
+| [Ledger ↗](https://github.com/yashG0/full-stack-job-application-tracker) | Job application tracker | Django REST · PostgreSQL |
+| [ReqLab ↗](https://github.com/yashG0/reqlab) | Native API testing workbench | Python · GTK4 |
+| [LinkPulse ↗](https://github.com/yashG0/linkpulse-website-monitoring-tool) | Website uptime monitoring | Go · PostgreSQL |
 
-\<details> \<summary>\<b>Explore what I'm currently working on\</b>\</summary>
+<details>
+<summary><strong>Explore my development interests</strong></summary>
 
-- Building backend applications.
-- Improving Python and PostgreSQL skills.
-- Studying system design and concurrency.
-- Exploring systems programming.
+- Backend architecture and API design.
+- Database engineering and query optimization.
+- Authentication and application security.
+- Linux and developer tooling.
+- Maintainable and testable software.
 
-\</details>
+</details>
 
 ## Architecture
+
+I prefer explicit boundaries, thin handlers and separated business logic.
 
 ```mermaid
 flowchart LR
@@ -61,49 +77,59 @@ flowchart LR
     D --> E[(PostgreSQL)]
 ```
 
-\<details>
-\<summary>\<b>My engineering approach\</b>\</summary>
+<details>
+<summary><strong>My engineering approach</strong></summary>
 
-- Thin route handlers.
-- Explicit business logic.
-- Separated database operations.
-- Input validation and authorization.
-- Maintainable and testable code.
+- Keep route handlers focused on HTTP concerns.
+- Separate business logic from database operations.
+- Validate inputs and handle errors explicitly.
+- Design for maintainability and security.
+- Prefer understandable solutions over unnecessary complexity.
 
-\</details>
+</details>
 
 ## Stack
 
 **Languages**
 
-\<img src="[https://skillicons.dev/icons?i=python,go,rust](https://skillicons.dev/icons?i=python,go,rust)" height="38" alt="Python, Go and Rust" />
+<p>
+<img src="https://skillicons.dev/icons?i=python,go,rust" height="38" alt="Python, Go and Rust" />
+</p>
 
 **Backend & Databases**
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite](https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite)" height="38" alt="Backend technologies" />
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,sqlite" height="38" alt="FastAPI, Django, PostgreSQL and SQLite" />
+</p>
 
 **Tools & Environment**
 
-\<img src="[https://skillicons.dev/icons?i=linux,docker,git](https://skillicons.dev/icons?i=linux,docker,git)" height="38" alt="Development tools" />
+<p>
+<img src="https://skillicons.dev/icons?i=linux,docker,git" height="38" alt="Linux, Docker and Git" />
+</p>
 
 ## Principles
 
-| Principle    | Belief                             |
-| :----------- | :--------------------------------- |
-| Simplicity   | Understandable over complicated    |
-| Architecture | Clear responsibilities             |
-| Reliability  | Predictable behaviour              |
-| Learning     | Build, break, debug, improve       |
-| Honesty      | Never claim what I haven't learned |
+| Principle | Belief |
+|:--|:--|
+| Simplicity | Understandable over complicated |
+| Architecture | Clear responsibilities |
+| Reliability | Predictable behaviour |
+| Learning | Build, break, debug, improve |
+| Honesty | Never claim what I haven't learned |
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="assets/y-logo.svg" width="38" alt="Y" />
+<img src="./assets/y-logo.svg" width="42" alt="Y" />
 
-**Build with curiosity. Understand deeply.**
+### Build with curiosity. Understand deeply.
 
-\<a href="[https://www.linkedin.com/in/yash-gaurkar-a897b3228/](https://www.linkedin.com/in/yash-gaurkar-a897b3228/)">Let's connect ↗\</a>
+<a href="https://www.linkedin.com/in/yash-gaurkar-a897b3228/">Let's connect ↗</a>
 
-\</div>
+<br/><br/>
+
+<sub>Designed with intention. Built through curiosity.</sub>
+
+</div>
