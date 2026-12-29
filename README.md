@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./assets/y-logo.svg" width="110" alt="Y, Yash's emblem" />
-
 <img src="./assets/hero.svg" width="100%" alt="Yash Gaurkar, Python backend developer. I build the logic behind the interface." />
 
 Nagpur, India &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/yash-gaurkar-a897b3228/) &nbsp;|&nbsp; [Repositories](https://github.com/yashG0?tab=repositories)
@@ -19,15 +17,7 @@ I build APIs, data models and developer tools, mostly in **Python**. I like know
 <a href="https://github.com/yashG0/linkpulse-website-monitoring-tool"><img src="./assets/linkpulse.svg" width="49%" alt="LinkPulse: website monitoring built with Go and PostgreSQL" /></a>
 </p>
 
-## How I structure a backend
-
-<img src="./assets/request-path.svg" width="100%" alt="Router, auth and validation, service, repository, PostgreSQL, and back" />
-
-- Validate input at the edge and make authorization explicit.
-- Keep business logic in services and data access in repositories.
-- Prefer small, clear components over clever abstractions.
-
-## Toolkit
+<img src="./assets/request-path.svg" width="100%" alt="Router, validation and auth, service, repository, PostgreSQL" />
 
 <img src="./assets/stack.svg" width="100%" alt="Python, Go, Rust, FastAPI, Django REST Framework, PostgreSQL, SQLite, CachyOS Linux, Docker, Git" />
 
@@ -35,14 +25,4 @@ I build APIs, data models and developer tools, mostly in **Python**. I like know
 
 Python internals, PostgreSQL query planning, concurrency, distributed systems and system design.
 
----
-
-<div align="center">
-
-**Still building. Still understanding.**
-
-Open to conversations about backend engineering and open source.
-
-<img src="./assets/y-logo.svg" width="44" alt="Y emblem" />
-
-</div>
+<a href="https://www.linkedin.com/in/yash-gaurkar-a897b3228/"><img src="./assets/footer.svg" width="100%" alt="Still building. Still understanding. Connect on LinkedIn." /></a>
